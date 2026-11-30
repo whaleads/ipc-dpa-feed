@@ -931,7 +931,7 @@ Vet (gram) 25
 Waarvan verzadigd (gram) 1.7
 Waarvan onverzadigd (gram) 0
 Zout 0.6</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>7.95 EUR</g:price>
     <g:sale_price>2.95 EUR</g:sale_price>
@@ -1626,40 +1626,6 @@ Ingrediënten: peterselie, knoflook, zwarte peper, rode paprika, zout, zonnebloe
     <g:custom_number_0>4.20</g:custom_number_0>
   </item>
   <item>
-    <g:id>67172</g:id>
-    <g:title>Kruidenmixen - Shoarma</g:title>
-    <g:description>Shoarma kruidenmix, 100 g.
-Een krachtige, aromatische mix voor het kruiden van shoarmavlees of kip.
-Een verrijking van vleesgerechten, pastasauzen en soepen.
-Kosher voor Pesach.
-
-Ingrediënten: paprika, knoflook, komijn, kurkuma, zwarte peper, zout, dextrose, antiklonter (E551), natuurlijke smaakstoffen
-Glutenvrij</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>4.20 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/kruiden?sku=67172</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67172%20shoarma%20kruiden-01KC70TRQHJTKK1DVNNEZFTAT2.jpg</g:image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67171-01KC70TRQ4YPSDP6W0N4M67AN7.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67155%20kruiden%20Ground%20Coriander-01KC70TRQFSJB09HNKB0ET6953.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67156%20Oriental%20cumin%20kruiden-01KC70TRQF58XA5EQTT9772PKC.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67186-01KC70TRQMQTRVRE7MN1DG0257.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67188-01KC70TRQP7TVT79X48Q5QP8X0.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67187-01KC70TRQWN5CTKPX7HHN4P393.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67176-01KC70TRR3E6KK0CHEPRSARW03.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67157%20baharat%20van%20voren-01KC70TRRJWMVF4SCGJDGEGA6M.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67175%20(2)-01KC70TRRMYZJ552PS0VSNBZC3.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67160-01KC70TRRXZVSYAA01511WCKW6.jpg</g:additional_image_link>
-    <g:brand>Taam Vareach Ltd</g:brand>
-    <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
-    <g:mpn>67172</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
-    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>4.20</g:custom_number_0>
-  </item>
-  <item>
     <g:id>67170</g:id>
     <g:title>Kruidenmixen - Mediterrane</g:title>
     <g:description>Mediterrane Kruidenmix, 30 g.
@@ -1684,6 +1650,40 @@ Ingrediënten: Oregano, zoete basilicum, tijm, rozemarijn</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67170</g:mpn>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>tot 15 euro</g:custom_label_2>
+    <g:custom_number_0>4.20</g:custom_number_0>
+  </item>
+  <item>
+    <g:id>67172</g:id>
+    <g:title>Kruidenmixen - Shoarma</g:title>
+    <g:description>Shoarma kruidenmix, 100 g.
+Een krachtige, aromatische mix voor het kruiden van shoarmavlees of kip.
+Een verrijking van vleesgerechten, pastasauzen en soepen.
+Kosher voor Pesach.
+
+Ingrediënten: paprika, knoflook, komijn, kurkuma, zwarte peper, zout, dextrose, antiklonter (E551), natuurlijke smaakstoffen
+Glutenvrij</g:description>
+    <g:availability>out of stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>4.20 EUR</g:price>
+    <g:link>https://www.israelwinkel.nl/producten/kruiden?sku=67172</g:link>
+    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67172%20shoarma%20kruiden-01KC70TRQHJTKK1DVNNEZFTAT2.jpg</g:image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67171-01KC70TRQ4YPSDP6W0N4M67AN7.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67155%20kruiden%20Ground%20Coriander-01KC70TRQFSJB09HNKB0ET6953.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67156%20Oriental%20cumin%20kruiden-01KC70TRQF58XA5EQTT9772PKC.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67186-01KC70TRQMQTRVRE7MN1DG0257.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67188-01KC70TRQP7TVT79X48Q5QP8X0.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67187-01KC70TRQWN5CTKPX7HHN4P393.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67176-01KC70TRR3E6KK0CHEPRSARW03.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67157%20baharat%20van%20voren-01KC70TRRJWMVF4SCGJDGEGA6M.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67175%20(2)-01KC70TRRMYZJ552PS0VSNBZC3.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67160-01KC70TRRXZVSYAA01511WCKW6.jpg</g:additional_image_link>
+    <g:brand>Taam Vareach Ltd</g:brand>
+    <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
+    <g:mpn>67172</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
@@ -2400,40 +2400,6 @@ Koning David</g:description>
     <g:custom_number_0>8.95</g:custom_number_0>
   </item>
   <item>
-    <g:id>62100</g:id>
-    <g:title>Zalfolie - Koning Salomo</g:title>
-    <g:description>Zalfolie 10ml
-
-Wierook en Mirre
-Roos van Saron
-Licht uit Jeruzalem
-Lelie der Dalen
-Leeuw van Juda
-Koning Salomo
-Koningin Esther
-Koning David</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>8.95 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/zalfolie?sku=62100</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62100-01M8EMWHPYFAAQ38JCKV7BBZ06.jpg</g:image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62101-01KC9JK8DQDF4VEG963TN4MK86.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62099-01KC9JK8DXTZFC85V0CRGBJCPT.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62094-01M8EMRWVK42X0N2CXKSBAFAMV.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62095-01M8EMTT1GBAETK6FVFX7V7WKP.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62096-01M8EMYM59XPPGRD5FDRA9815D.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62098-01M8EN0FVVS4N2AKGYE2XJ8BSH.jpg</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62097-01M8EN26CPCM3ESDTC200YVK3A.jpg</g:additional_image_link>
-    <g:brand>Ein Gedi Cosmetics &amp; Pharma ltd</g:brand>
-    <g:item_group_id>prod_01K18TP1A7GZCGR7MSRCEFEADK</g:item_group_id>
-    <g:mpn>62100</g:mpn>
-    <g:product_type>Jodendom &amp; Israel &gt; Zalfolie &gt; Mooi &amp; Gezond &gt; Parfum</g:product_type>
-    <g:custom_label_0>Jodendom &amp; Israel</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>8.95</g:custom_number_0>
-  </item>
-  <item>
     <g:id>62096</g:id>
     <g:title>Zalfolie - Roos van Saron</g:title>
     <g:description>Zalfolie 10ml
@@ -2529,6 +2495,40 @@ Koning David</g:description>
     <g:brand>Ein Gedi Cosmetics &amp; Pharma ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A7GZCGR7MSRCEFEADK</g:item_group_id>
     <g:mpn>62097</g:mpn>
+    <g:product_type>Jodendom &amp; Israel &gt; Zalfolie &gt; Mooi &amp; Gezond &gt; Parfum</g:product_type>
+    <g:custom_label_0>Jodendom &amp; Israel</g:custom_label_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>tot 15 euro</g:custom_label_2>
+    <g:custom_number_0>8.95</g:custom_number_0>
+  </item>
+  <item>
+    <g:id>62100</g:id>
+    <g:title>Zalfolie - Koning Salomo</g:title>
+    <g:description>Zalfolie 10ml
+
+Wierook en Mirre
+Roos van Saron
+Licht uit Jeruzalem
+Lelie der Dalen
+Leeuw van Juda
+Koning Salomo
+Koningin Esther
+Koning David</g:description>
+    <g:availability>out of stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>8.95 EUR</g:price>
+    <g:link>https://www.israelwinkel.nl/producten/zalfolie?sku=62100</g:link>
+    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62100-01M8EMWHPYFAAQ38JCKV7BBZ06.jpg</g:image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62101-01KC9JK8DQDF4VEG963TN4MK86.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62099-01KC9JK8DXTZFC85V0CRGBJCPT.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62094-01M8EMRWVK42X0N2CXKSBAFAMV.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62095-01M8EMTT1GBAETK6FVFX7V7WKP.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62096-01M8EMYM59XPPGRD5FDRA9815D.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62098-01M8EN0FVVS4N2AKGYE2XJ8BSH.jpg</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/62097-01M8EN26CPCM3ESDTC200YVK3A.jpg</g:additional_image_link>
+    <g:brand>Ein Gedi Cosmetics &amp; Pharma ltd</g:brand>
+    <g:item_group_id>prod_01K18TP1A7GZCGR7MSRCEFEADK</g:item_group_id>
+    <g:mpn>62100</g:mpn>
     <g:product_type>Jodendom &amp; Israel &gt; Zalfolie &gt; Mooi &amp; Gezond &gt; Parfum</g:product_type>
     <g:custom_label_0>Jodendom &amp; Israel</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
@@ -6974,7 +6974,7 @@ Bijpassende kaarsen zijn hier te bestellen.</g:description>
     <g:title>Koperen menora 27cm</g:title>
     <g:description>Prachtige zevenarmige kandelaar, het symbool van de staat Israël, uitgevoerd in koper.
 De originele gouden menora stond in het Heilige in de tabernakel en in de tempel.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>129.00 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/koperen-menora-27cm</g:link>
@@ -7430,7 +7430,7 @@ Olijfolie is bekend uit de keuken, maar het is ook een geweldige en gezonde opti
 
 Ingrediënten:
 Aqua, Glycerin, Shea (Buiyrospermum Parkii) Butter, Stearic Acid, Cetyl Alcohol, Triethanolamine, Carbomer, Shea (Butyrospermum Parkii) Butter, Fragrance, Sorbic Acid, Sorbitol, Fragrance, Hyaluronic Acid, Benzyl Alcohol, Tatrasodium Edta, Hydrolyzed Collagen, Vitis Vinifera (Grape) Seed oil, Maris Sal (Dead Sea Salt), Persea Grattissmima (Avocado) Oil, Aloe Barbadensis Leaf Juice, Cocos Nucifera (Coconut) Oil, Olea Europaea (Olive) Fruit oil, Hippophae Rhamnoides (Sea Bucktorn) Fruit Oil, Simmondsia Chinensis (Jojoba) Seed Oil, Punica Granatum (Pomegranate) Fruit Extract, Actinidia Chinensis (Kiwi) Fruit Extract, Mangifera Indica (Mango) Fruit Extract, Passiflora Incarnata (Passifloraceae) Fruit Extract, Musa Sapientem (Banana) Fruit Extract, Fragaria ananassa (Strawberry) Fruit Extract, Beta Vulgaris Root Extract, CucurbitaPepo (Pumpkin) Fruit Extract, Cucumis Sativus (Cucumber) Fruit Extract, Pyrus Malus (Apple) Fruit Extract, Argania Spinosa Kernel Oil, Tocopheryl acetate (vitamin E), Panthenol, Magnesium Ascorbyl Phosphate.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>19.50 EUR</g:price>
     <g:sale_price>12.50 EUR</g:sale_price>

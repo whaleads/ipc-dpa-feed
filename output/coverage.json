@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-11-30T15:13:51+00:00",
-  "source_items": 606,
-  "feed_items": 606,
+  "generated_utc": "2026-12-01T22:29:02+00:00",
+  "source_items": 614,
+  "feed_items": 614,
   "skipped": 0,
-  "in_stock": 544,
-  "out_of_stock": 62,
+  "in_stock": 547,
+  "out_of_stock": 67,
   "on_sale": 50,
   "duplicate_ids": [
     "75226",
@@ -16,14 +16,14 @@
     "75227 -> 75227..",
     "75228 -> 75228.."
   ],
-  "brand_fallback": 220,
+  "brand_fallback": 228,
   "titles_cleaned": 391,
   "description_fallback": 1,
   "coverage": {
-    "sitemap_product_pages": 433,
-    "feed_product_pages": 422,
-    "covered": 422,
-    "coverage": 0.9746,
+    "sitemap_product_pages": 435,
+    "feed_product_pages": 424,
+    "covered": 424,
+    "coverage": 0.9747,
     "in_sitemap_not_in_feed": [
       "/producten/ik-wil-mijn-product-laten-inpakken",
       "/producten/moraz-polygonum-dagcreme-nd",

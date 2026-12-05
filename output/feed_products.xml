@@ -900,7 +900,6 @@ Zout 0.6</g:description>
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>7.95 EUR</g:price>
-    <g:sale_price>2.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/sauzen?sku=68202</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68202%20SAUS-knoflook-01KFDKAF8A0CPPPGQZ6CE8DY67.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68200%20SAUS-bbq-01KFDKAF7TK4B11SNHBEK5EC6R.jpg</g:additional_image_link>
@@ -910,9 +909,9 @@ Zout 0.6</g:description>
     <g:mpn>68202</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Saus</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>2.95</g:custom_number_0>
+    <g:custom_number_0>7.95</g:custom_number_0>
   </item>
   <item>
     <g:id>68200</g:id>
@@ -934,7 +933,6 @@ Vet 1</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>7.95 EUR</g:price>
-    <g:sale_price>2.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/sauzen?sku=68200</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68200%20SAUS-bbq-01KFDKAF7TK4B11SNHBEK5EC6R.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68201%20SAUS-pruim-01KFDKAF867QX78NF1ATSWVKK6.jpg</g:additional_image_link>
@@ -944,9 +942,9 @@ Vet 1</g:description>
     <g:mpn>68200</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Saus</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>2.95</g:custom_number_0>
+    <g:custom_number_0>7.95</g:custom_number_0>
   </item>
   <item>
     <g:id>68201</g:id>
@@ -971,7 +969,6 @@ Zout 0.7</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>7.95 EUR</g:price>
-    <g:sale_price>2.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/sauzen?sku=68201</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68201%20SAUS-pruim-01KFDKAF867QX78NF1ATSWVKK6.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/68200%20SAUS-bbq-01KFDKAF7TK4B11SNHBEK5EC6R.jpg</g:additional_image_link>
@@ -981,9 +978,9 @@ Zout 0.7</g:description>
     <g:mpn>68201</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Saus</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>2.95</g:custom_number_0>
+    <g:custom_number_0>7.95</g:custom_number_0>
   </item>
   <item>
     <g:id>74745</g:id>
@@ -1034,7 +1031,6 @@ Zout 0.02</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.95 EUR</g:price>
-    <g:sale_price>2.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/charosset-dadel-appel-spread</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67020%20nwe%20charoset%20najaar%202026%20klein%20formaat-01M2QA36QVKZS08MAACNHPDJEF.png</g:image_link>
     <g:brand>Beth-El food ltd</g:brand>
@@ -1042,9 +1038,9 @@ Zout 0.02</g:description>
     <g:mpn>67020</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Dadelproducten &gt; Ontbijt &gt; Jam</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>2.95</g:custom_number_0>
+    <g:custom_number_0>4.95</g:custom_number_0>
   </item>
   <item>
     <g:id>67057</g:id>
@@ -1228,10 +1224,28 @@ Zout 0.26</g:description>
   <item>
     <g:id>67174</g:id>
     <g:title>Kruidenmixen - Shish kebab</g:title>
-    <g:description>Kruidenmix Shish kebab, 100 g.
-Heerlijke kruiden voor bij gegrild vlees en voor in Arabische sauzen!
-
-Ingrediënten: specerijen, zout, dextrose, antiklonter (E551)specerijen, zout, dextrose, antiklonter (E551)</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1259,9 +1273,28 @@ Ingrediënten: specerijen, zout, dextrose, antiklonter (E551)specerijen, zout, d
   <item>
     <g:id>67167</g:id>
     <g:title>Kruidenmixen - Hawaij</g:title>
-    <g:description>Arabische Soepkruidenmix, 100 g.
-Hawaij is 'benodigdheden' in het Arabisch.
-Geef uw soep een mediterraan tintje met deze verrukkelijke mix van peper, kurkuma, komijn, kruidnagel en kardemon.</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1289,10 +1322,28 @@ Geef uw soep een mediterraan tintje met deze verrukkelijke mix van peper, kurkum
   <item>
     <g:id>67176</g:id>
     <g:title>Kruidenmixen - Gebakken aardappeltjes</g:title>
-    <g:description>Kruidenmix voor gebakken aardappels, 100 g.
-Een heerlijk aroma dat ook in antipasti goed smaakt.
-
-Ingrediënten: rozemarijn, paprika, knoflook, tijm, ui, koriander, suikers en zout</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1320,10 +1371,28 @@ Ingrediënten: rozemarijn, paprika, knoflook, tijm, ui, koriander, suikers en zo
   <item>
     <g:id>67184</g:id>
     <g:title>Kruidenmixen - Ras al hanut</g:title>
-    <g:description>Ras al Hanut Kruidenmix, 100 g.
-Oriëntaalse mix van verfijnde specerijen voor gehakt, kip, soep en stoofschotels.
-
-Ingrediënten: komijn, koriander, gember, kaneel, kruidnagel, kardemom</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1351,9 +1420,28 @@ Ingrediënten: komijn, koriander, gember, kaneel, kruidnagel, kardemom</g:descri
   <item>
     <g:id>67187</g:id>
     <g:title>Kruidenmixen - Vis</g:title>
-    <g:description>Viskruidenmix, 90 g.
-
-Ingrediënten: zwarte peper, paprika, knoflook, ui, peterselie, zout, rode paprika, groene paprika, zonnebloemolie</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1381,10 +1469,28 @@ Ingrediënten: zwarte peper, paprika, knoflook, ui, peterselie, zout, rode papri
   <item>
     <g:id>67175</g:id>
     <g:title>Kruidenmixen - BBQ chicken</g:title>
-    <g:description>Barbecue kip kruidenmix, 120 g.
-Heerlijk om kip mee te kruiden, zoals kipfilet, schnitzel en spiesjes. Om mee te koken, roosteren, voor de barbecue en om te marineren.
-
-Ingrediënten: Kruiden (Paprika, knoflook, black peper, tijm) zout, plantaardige olie.</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1412,9 +1518,28 @@ Ingrediënten: Kruiden (Paprika, knoflook, black peper, tijm) zout, plantaardige
   <item>
     <g:id>67185</g:id>
     <g:title>Kruidenmixen - Spread and salade</g:title>
-    <g:description>Spread en saladekruidenmix, 90 g.
-
-Ingrediënten: peterselie, knoflook, zwarte peper, rode paprika, zout, zonnebloemolie</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1442,13 +1567,32 @@ Ingrediënten: peterselie, knoflook, zwarte peper, rode paprika, zout, zonnebloe
   <item>
     <g:id>67170</g:id>
     <g:title>Kruidenmixen - Mediterrane</g:title>
-    <g:description>Mediterrane Kruidenmix, 30 g.
-Heerlijk op pizza, pasta of door de salade. Met o.a. basilicum en oregano.
-
-Ingrediënten: Oregano, zoete basilicum, tijm, rozemarijn</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
+    <g:sale_price>1.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/kruiden?sku=67170</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67170-01KC70TRT1QG3W0KTRQ5CPJ5YT.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67171-01KC70TRQ4YPSDP6W0N4M67AN7.jpg</g:additional_image_link>
@@ -1466,18 +1610,35 @@ Ingrediënten: Oregano, zoete basilicum, tijm, rozemarijn</g:description>
     <g:mpn>67170</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_1>aanbieding</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>4.20</g:custom_number_0>
+    <g:custom_number_0>1.50</g:custom_number_0>
   </item>
   <item>
     <g:id>67156</g:id>
     <g:title>Kruidenmixen - Oosterse komijn</g:title>
-    <g:description>Oosterse komijn (Oriental Cumin)
-Gebruik bij gebakken aardappeltjes, roerbakgroenten, vleesmarinade of bij het kruiden van gehakt.
-
-Ingrediënten: 100% komijn
-﻿(Glutenvrij)</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1505,9 +1666,28 @@ Ingrediënten: 100% komijn
   <item>
     <g:id>67186</g:id>
     <g:title>Kruidenmixen - Vlees</g:title>
-    <g:description>Vleeskruidenmix, 90 g.
-
-Ingrediënten: zwarte peper, knoflook, zout, rode paprika, groene paprika, zonnebloemolie</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1535,15 +1715,28 @@ Ingrediënten: zwarte peper, knoflook, zout, rode paprika, groene paprika, zonne
   <item>
     <g:id>67181</g:id>
     <g:title>Kruidenmixen - Sweet Paprika</g:title>
-    <g:description>Zoete paprika kruidenmix
-100gr
-Geef gerechten een warme, lichtzoete paprikasmaak met onze 100% Sweet Paprika Kruidenmix. Gemaakt van pure paprika zonder, onnodige toevoegingen. Perfect om gerechten meer kleur, geur en smaak te geven.
-Gebruik sweet paprika bij gegrilde kip of kip uit de oven, over gebakken aardappeltjes en frietjes, in stoofgerechten en sauzen, in soepen voor een extra diepe smaak en door groenten, roerbakgerechten en salades.
-
-Een snufje maakt al een groot verschil!
-Ga voor puur, veelzijdig en heerlijk: de smaak van Israël.
-
-Ingrediënten: 100% paprika</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1571,10 +1764,28 @@ Ingrediënten: 100% paprika</g:description>
   <item>
     <g:id>67155</g:id>
     <g:title>Kruidenmixen - Gemalen koriander</g:title>
-    <g:description>Gemalen koriander (Ground Coriander)
-Heerlijk bij Oosterse en Mexicaanse gerechten, kipgerechten zoals tikka masala, in sauzen, salsa's, compotes en chutneys.
-
-Ingrediënten: 100% koriander (Glutenvrij)</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1602,13 +1813,28 @@ Ingrediënten: 100% koriander (Glutenvrij)</g:description>
   <item>
     <g:id>67172</g:id>
     <g:title>Kruidenmixen - Shoarma</g:title>
-    <g:description>Shoarma kruidenmix, 100 g.
-Een krachtige, aromatische mix voor het kruiden van shoarmavlees of kip.
-Een verrijking van vleesgerechten, pastasauzen en soepen.
-Kosher voor Pesach.
-
-Ingrediënten: paprika, knoflook, komijn, kurkuma, zwarte peper, zout, dextrose, antiklonter (E551), natuurlijke smaakstoffen
-Glutenvrij</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1636,10 +1862,28 @@ Glutenvrij</g:description>
   <item>
     <g:id>67171</g:id>
     <g:title>Kruidenmixen - Za'atar</g:title>
-    <g:description>Kruidenmix Zahatar, 100 g.
-Een mediterrane mix met hysop als hoofdbestanddeel. Heerlijk in salades, soepen, pasta, vis- en vleesgerechten. Ook lekker in onze humus!
-
-Ingrediënten: zahatar, peterselie, sesamzaad, kruiden, zout, olijf olie</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1667,13 +1911,28 @@ Ingrediënten: zahatar, peterselie, sesamzaad, kruiden, zout, olijf olie</g:desc
   <item>
     <g:id>67161</g:id>
     <g:title>Kruidenmixen - Kurkuma (Tumeric)</g:title>
-    <g:description>Kruidenmix Tumeric (Kurkuma, geelwortel), 100 g.
-
-Ingrediënten: 100% kurkuma (geelwortel)
-
-Kurkuma wordt gebruikt in allerlei gerechten. Denk hierbij aan: in soepen, in stoofpotjes, in de thee, rijst en in roerbakgerechten. Het is ook een kruid dat onder andere ontstekingsremmend werkt, pijnstillend en het bevordert je spijsvertering.
-Kijk op internet voor een heerlijk recept, zoals die van pompoensoep met zoete aardappel en kurkuma. Eet smakelijk!
-Naast het gebruik in de keuken kun je er ook papier en textiel mee verven! Gebruik 1 eetlepel voor 1 liter heet water (tip: gebruik een glazen of metalen bak) en leg het te verven textiel of papier hierin zeker een uur te weken. Spoel het daarna goed af. Let op: het geeft in de wasmachine nog wel een aantal keer af. Was dus met gelijke kleuren, of alleen.</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1701,13 +1960,28 @@ Naast het gebruik in de keuken kun je er ook papier en textiel mee verven! Gebru
   <item>
     <g:id>67163</g:id>
     <g:title>Kruidenmixen - Alles voor een bagel</g:title>
-    <g:description>Geef uw bagel in een handomdraai extra smaak en een heerlijke bite met deze kruidige topping.
-Maar, ook heerlijk over een frisse salade, omelet, avocado-toast of versgebakken groenten.
-
-Tip: meng de kruiden door roomkaas en smeer dit op de bagel of een vers broodje.
-Of strooi naar smaak over een gekookt of gebakken eitje.
-
-Ingrediënten: witte sesam, ui, knoflook, maanzaad, zwarte sesam, zout.</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1735,10 +2009,28 @@ Ingrediënten: witte sesam, ui, knoflook, maanzaad, zwarte sesam, zout.</g:descr
   <item>
     <g:id>67182</g:id>
     <g:title>Kruidenmixen - Toscaans</g:title>
-    <g:description>Toscaanse kruidenmix, 120 g.
-Mix van kruiden en specerijen voor aardappelgerechten, stoofschotels, kip- en visgerechten, groenteschotels en natuurlijk in de Italiaanse gerechten!
-
-Ingrediënten: Zoete paprika, rozemarijn, tijm, knoflook, zout, plantaardige olie, E551</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1766,11 +2058,28 @@ Ingrediënten: Zoete paprika, rozemarijn, tijm, knoflook, zout, plantaardige oli
   <item>
     <g:id>67165</g:id>
     <g:title>Kruidenmixen - Knoflookstokbrood</g:title>
-    <g:description>Kruidenmix voor knoflookbrood, 100 g.
-Maak in een handomdraai heerlijk knoflookbrood uit de oven!
-Meng een theelepel olijf olie met 1 theelepel kruidenmix, spreid het over het brood en rooster het in de oven.
-
-Ingrediënten: Knoflook(74%), zwarte peper, oregano, zout.</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1798,10 +2107,28 @@ Ingrediënten: Knoflook(74%), zwarte peper, oregano, zout.</g:description>
   <item>
     <g:id>67158</g:id>
     <g:title>Kruidenmixen - Gehaktbal</g:title>
-    <g:description>Kruidenmix voor het lekkerste balletje, 100 g.
-Niet alleen voor gehakt, maar ook heerlijk bij hummus, kip en avocado.
-
-Ingrediënten: Paprika, Knoflook, Zout, Chili, Koriander, Komijn, Dextrose, Antiklontering (E551)</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1829,10 +2156,28 @@ Ingrediënten: Paprika, Knoflook, Zout, Chili, Koriander, Komijn, Dextrose, Anti
   <item>
     <g:id>67157</g:id>
     <g:title>Kruidenmixen - Baharat</g:title>
-    <g:description>Baharat, 80 g.
-Heerlijk bij lamsvlees, kip, groenten, soep, stoofpotten, couscous en sauzen, of als marinade met olijfolie bij gegrild vlees.
-
-Ingrediënten: koriander, Spaanse peper, kaneel, gember, kruidnagel en nootmuskaat</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1860,10 +2205,28 @@ Ingrediënten: koriander, Spaanse peper, kaneel, gember, kruidnagel en nootmuska
   <item>
     <g:id>67160</g:id>
     <g:title>Kruidenmixen - Gebroken chili peper</g:title>
-    <g:description>Gebroken chilipeper, 70 g.
-Geeft extra pit aan sauzen, marinades of aan gerechten op uw bord.
-
-Ingrediënten: 100% pittige chili peper</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -1891,9 +2254,28 @@ Ingrediënten: 100% pittige chili peper</g:description>
   <item>
     <g:id>67188</g:id>
     <g:title>Kruidenmixen - Kip</g:title>
-    <g:description>Kipkruidenmix, 90 g.
-
-Ingrediënten: paprika, zwarte peper, knoflook, peterselie tijm, zout, rode paprika, groene paprika, zonnebloemolie</g:description>
+    <g:description>Alles voor een bagel
+Baharat
+BBQ chicken barbecue
+Gebakken aardappeltjes roasted potatoes
+Gebroken chilipeper crushed chilipepper
+Gehaktbal meatball
+Gemalen koriander
+Kip
+Knoflookbrood garlic bread
+Kurkuma tumeric
+Mediterrane Italiaans
+Oosterse komijn oriental cumin
+Ras al Hanut
+Shish kebab
+Shoarma
+Soep Hawaij
+Spread Salade
+Toscaans
+Vis
+Vlees
+Za'atar zaatar
+Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
@@ -3361,8 +3743,8 @@ Dit betreft een natuurproduct en handwerk, iedere herder is dus uniek qua vorm e
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01K18TP1A83N9PENSBRK4VNQ4K</g:item_group_id>
     <g:mpn>93123</g:mpn>
-    <g:product_type>Cadeaus &gt; Wonen &gt; Olijfhout</g:product_type>
-    <g:custom_label_0>Cadeaus</g:custom_label_0>
+    <g:product_type>Wonen &gt; Olijfhout</g:product_type>
+    <g:custom_label_0>Wonen</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
     <g:custom_number_0>28.50</g:custom_number_0>
@@ -3614,7 +3996,7 @@ Ook voor christenen is het leven belangrijk. De Here Jezus zelf zegt dat hij het
     <g:brand>Ben Yehuda Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A8803Y3S6M1ZCASTKM</g:item_group_id>
     <g:mpn>15010</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Oorbellen</g:product_type>
+    <g:product_type>Sieraden &amp; Mode &gt; Oorbellen &gt; Cadeaus</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
@@ -3725,7 +4107,6 @@ Benzeensulfonzuur, C10-13-alkylderivaten, natriumzouten</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>8.95 EUR</g:price>
-    <g:sale_price>4.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/all-purpose-schoonmaakgel-jet</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/4548049390.jpg</g:image_link>
     <g:brand>Sano International ltd</g:brand>
@@ -3733,9 +4114,9 @@ Benzeensulfonzuur, C10-13-alkylderivaten, natriumzouten</g:description>
     <g:mpn>75056</g:mpn>
     <g:product_type>Wonen &gt; Voedsel &amp; Keuken &gt; Keuken &gt; Keuken accessoires &gt; Schoonmaak</g:product_type>
     <g:custom_label_0>Wonen</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>4.50</g:custom_number_0>
+    <g:custom_number_0>8.95</g:custom_number_0>
   </item>
   <item>
     <g:id>93114</g:id>
@@ -4698,7 +5079,7 @@ Water, Natriumlaurethsulfaat, Glycerine, Cocamide DEA, Cocamidopropylbetaïne, N
     <g:brand>Ben Yehuda Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A9BYPFP8AW11HQ38DS</g:item_group_id>
     <g:mpn>15007</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Oorbellen</g:product_type>
+    <g:product_type>Sieraden &amp; Mode &gt; Oorbellen &gt; Cadeaus</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -5000,8 +5381,8 @@ Per spray 150ml</g:description>
     <g:brand>Meydale Soaps ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A9RHZ6NCWR3CE8AG5B</g:item_group_id>
     <g:mpn>73410</g:mpn>
-    <g:product_type>Cadeaus &gt; Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
-    <g:custom_label_0>Cadeaus</g:custom_label_0>
+    <g:product_type>Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
+    <g:custom_label_0>Wonen</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
     <g:custom_number_0>9.95</g:custom_number_0>
@@ -5025,8 +5406,8 @@ Per spray 150ml</g:description>
     <g:brand>Meydale Soaps ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A9RHZ6NCWR3CE8AG5B</g:item_group_id>
     <g:mpn>73411</g:mpn>
-    <g:product_type>Cadeaus &gt; Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
-    <g:custom_label_0>Cadeaus</g:custom_label_0>
+    <g:product_type>Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
+    <g:custom_label_0>Wonen</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
     <g:custom_number_0>9.95</g:custom_number_0>
@@ -5050,8 +5431,8 @@ Per spray 150ml</g:description>
     <g:brand>Meydale Soaps ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A9RHZ6NCWR3CE8AG5B</g:item_group_id>
     <g:mpn>73412</g:mpn>
-    <g:product_type>Cadeaus &gt; Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
-    <g:custom_label_0>Cadeaus</g:custom_label_0>
+    <g:product_type>Wonen &gt; Huisparfums &gt; Sieraden &amp; Mode</g:product_type>
+    <g:custom_label_0>Wonen</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
     <g:custom_number_0>9.95</g:custom_number_0>
@@ -6020,7 +6401,6 @@ Vaatwasser- en magnetron bestendig.
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>24.95 EUR</g:price>
-    <g:sale_price>15.00 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/keramiek-bord-olijf</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/3852173293.jpg</g:image_link>
     <g:brand>George Kouz Ceramics</g:brand>
@@ -6028,9 +6408,9 @@ Vaatwasser- en magnetron bestendig.
     <g:mpn>67585</g:mpn>
     <g:product_type>Wonen &gt; Aardewerk &gt; Keuken &gt; Keuken accessoires</g:product_type>
     <g:custom_label_0>Wonen</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
-    <g:custom_number_0>15.00</g:custom_number_0>
+    <g:custom_number_0>24.95</g:custom_number_0>
   </item>
   <item>
     <g:id>67583</g:id>
@@ -7001,7 +7381,6 @@ Ingrediënten:
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>2.75 EUR</g:price>
-    <g:sale_price>1.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/doppindas</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/3226137588.jpg</g:image_link>
     <g:brand>Eurocompany</g:brand>
@@ -7009,9 +7388,9 @@ Ingrediënten:
     <g:mpn>63050</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Zaden &gt; Tussendoor</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>1.95</g:custom_number_0>
+    <g:custom_number_0>2.75</g:custom_number_0>
   </item>
   <item>
     <g:id>75274</g:id>
@@ -7120,7 +7499,6 @@ Olijfolie is bekend uit de keuken, maar het is ook een geweldige en gezonde opti
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>18.95 EUR</g:price>
-    <g:sale_price>9.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/shemen-amour-bodylotion-olijfolie</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/74766%20body%20lotion%20nwe%20verpakking%20-%20klein%20formaat-01KPDDJTG3T6NE09RJ94VAXT1K.png</g:image_link>
     <g:brand>S.A. Cozmetiks ltd</g:brand>
@@ -7128,9 +7506,9 @@ Olijfolie is bekend uit de keuken, maar het is ook een geweldige en gezonde opti
     <g:mpn>74766</g:mpn>
     <g:product_type>Mooi &amp; Gezond &gt; Lichaamsverzorging &gt; Bodycreme &gt; Bodylotion &gt; Shemen amour &gt; Cadeaus &gt; Cadeaus voor haar &gt; Overige body producten</g:product_type>
     <g:custom_label_0>Mooi &amp; Gezond</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>9.50</g:custom_number_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
+    <g:custom_number_0>18.95</g:custom_number_0>
   </item>
   <item>
     <g:id>94311</g:id>
@@ -7433,7 +7811,6 @@ Aqua, Glycerin, Shea (Buiyrospermum Parkii) Butter, Stearic Acid, Cetyl Alcohol,
     <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>19.50 EUR</g:price>
-    <g:sale_price>12.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/shemen-amour-dagcreme-met-olijfolie</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/2893410454.jpg</g:image_link>
     <g:brand>S.A. Cozmetiks ltd</g:brand>
@@ -7441,9 +7818,9 @@ Aqua, Glycerin, Shea (Buiyrospermum Parkii) Butter, Stearic Acid, Cetyl Alcohol,
     <g:mpn>74765</g:mpn>
     <g:product_type>Mooi &amp; Gezond &gt; Gezichtsverzorging &gt; Dagcreme &gt; Shemen amour</g:product_type>
     <g:custom_label_0>Mooi &amp; Gezond</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>12.50</g:custom_number_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
+    <g:custom_number_0>19.50</g:custom_number_0>
   </item>
   <item>
     <g:id>74767</g:id>
@@ -9537,7 +9914,6 @@ Ingrediënten: Petrolatum, Sage (Salvia Officinalis) &amp; Polygonum Bistorta, P
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>6.50 EUR</g:price>
-    <g:sale_price>4.95 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/moraz-lippenbalsem</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/2893539865.jpg</g:image_link>
     <g:brand>Moraz medical herbs ltd</g:brand>
@@ -9545,9 +9921,9 @@ Ingrediënten: Petrolatum, Sage (Salvia Officinalis) &amp; Polygonum Bistorta, P
     <g:mpn>75206</g:mpn>
     <g:product_type>Mooi &amp; Gezond &gt; Moraz</g:product_type>
     <g:custom_label_0>Mooi &amp; Gezond</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>4.95</g:custom_number_0>
+    <g:custom_number_0>6.50</g:custom_number_0>
   </item>
   <item>
     <g:id>19061</g:id>
@@ -12321,7 +12697,6 @@ Het is een betekenisvol sieraad om dichtbij het hart te dragen als persoonlijk s
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>119.00 EUR</g:price>
-    <g:sale_price>69.00 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/zilveren-hanger-levensboom</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/12911%20hanger%20levensboom%20klein%20formaat-01KKEA5B7EFGNDTE7BF6JXTNH9.png</g:image_link>
     <g:brand>Israël Producten Centrum</g:brand>
@@ -12329,9 +12704,9 @@ Het is een betekenisvol sieraad om dichtbij het hart te dragen als persoonlijk s
     <g:mpn>12911</g:mpn>
     <g:product_type>Sieraden &amp; Mode &gt; Hangers</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
-    <g:custom_label_2>30 tot 75 euro</g:custom_label_2>
-    <g:custom_number_0>69.00</g:custom_number_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
+    <g:custom_number_0>119.00</g:custom_number_0>
   </item>
   <item>
     <g:id>73138</g:id>
@@ -13005,7 +13380,6 @@ In verband met het risico op breuk bij verzending is de minimum bestelhoeveelhei
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>9.80 EUR</g:price>
-    <g:sale_price>7.49 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/segal-droge-rode-wijn</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/09201%20segal%20rood%2006-2026-01KVFCBWXRT5XMP194FSSY9GMV.jpg</g:image_link>
     <g:brand>Israël Producten Centrum</g:brand>
@@ -13013,9 +13387,9 @@ In verband met het risico op breuk bij verzending is de minimum bestelhoeveelhei
     <g:mpn>09201</g:mpn>
     <g:product_type>Wijn &gt; Rode wijn</g:product_type>
     <g:custom_label_0>Wijn</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>7.49</g:custom_number_0>
+    <g:custom_number_0>9.80</g:custom_number_0>
   </item>
   <item>
     <g:id>33030</g:id>
@@ -14505,7 +14879,7 @@ Verguld zilver = zilver met een laagje goud erover.</g:description>
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01M2QR9ETCEYD50CH6SPN75QX0</g:item_group_id>
     <g:mpn>15013</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Armbanden</g:product_type>
+    <g:product_type>Sieraden &amp; Mode &gt; Armbanden &gt; Cadeaus &gt; Cadeaus voor haar</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>30 tot 75 euro</g:custom_label_2>
@@ -14889,7 +15263,7 @@ Verkrijgbaar in de maten S t/m XXL.</g:description>
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01M34DVBB6CADNPX348BPEC7F0</g:item_group_id>
     <g:mpn>15012</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Hangers</g:product_type>
+    <g:product_type>Sieraden &amp; Mode &gt; Hangers &gt; Cadeaus &gt; Cadeaus voor haar</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
@@ -15464,8 +15838,8 @@ Ook los verkrijgbaar.</g:description>
     <g:brand>Yemini Jewelry</g:brand>
     <g:item_group_id>prod_01M4FRY8M497GCNENGNDFA7NBG</g:item_group_id>
     <g:mpn>14175</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Sets</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:product_type>Cadeaus &gt; Cadeaus voor haar &gt; Sieraden &amp; Mode &gt; Sets</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
     <g:custom_label_1>aanbieding</g:custom_label_1>
     <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
     <g:custom_number_0>115.00</g:custom_number_0>
@@ -15529,8 +15903,8 @@ Armband 17-20cm</g:description>
     <g:brand>Yemini Jewelry</g:brand>
     <g:item_group_id>prod_01M4FVSEHP9128N1G6PEX3QW1S</g:item_group_id>
     <g:mpn>14173</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Sets</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:product_type>Cadeaus &gt; Sieraden &amp; Mode &gt; Sets</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
     <g:custom_label_1>aanbieding</g:custom_label_1>
     <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
     <g:custom_number_0>129.00</g:custom_number_0>
@@ -15548,8 +15922,8 @@ Armband 17-20cm</g:description>
     <g:brand>Yemini Jewelry</g:brand>
     <g:item_group_id>prod_01M4FW2HJ5VVKXD4GAB3FBHXYM</g:item_group_id>
     <g:mpn>14171</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Colliers</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:product_type>Cadeaus &gt; Sieraden &amp; Mode &gt; Colliers</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
     <g:custom_number_0>105.00</g:custom_number_0>
@@ -15588,8 +15962,8 @@ Armband 16-19cm</g:description>
     <g:brand>Yemini Jewelry</g:brand>
     <g:item_group_id>prod_01M4FWEY5B5M6437D58DKAQD0Q</g:item_group_id>
     <g:mpn>14174</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Sets</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:product_type>Cadeaus &gt; Cadeaus voor haar &gt; Sieraden &amp; Mode &gt; Sets</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
     <g:custom_label_1>aanbieding</g:custom_label_1>
     <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
     <g:custom_number_0>149.00</g:custom_number_0>
@@ -15607,8 +15981,8 @@ Armband 16-19cm</g:description>
     <g:brand>Yemini Jewelry</g:brand>
     <g:item_group_id>prod_01M4FWT1D3GK8MNGB25TBK7E67</g:item_group_id>
     <g:mpn>14170</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Colliers</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:product_type>Cadeaus &gt; Sieraden &amp; Mode &gt; Colliers</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
     <g:custom_number_0>77.00</g:custom_number_0>
@@ -15773,7 +16147,7 @@ Deze Bijbelwaaier is niet alleen een must-have voor iedere Israëlvriend, het is
 De groep Zionisten groeit. Ook in Nederland. Velen van hen beweren geen antisemiet te zijn omdat ze beweging scheiden van het Joodse volk. Toegegeven, niet alle Joden zijn zionist en niet alle zionisten zijn Joods. Echter op het moment dat men actief het Joodse volk een staat ontzegt en het land Israël 'van de rivier tot de zee' wil doen verdwijnen, kun je gerust spreken van anti-Joodse sentimenten.
 
 De oude taalmeester Gerard Reve zei het al 50 jaar geleden: 'Antisemitisme is weer erg in de mode. Dat heet nu heel zedig antizionisme.'
-IN deze bundel vindt de lezer een veelheid aan meningen, gedachten, indrukken en gevoelens, allemaal gebaseerd op historische feiten, die vaak niet bekend zijn.
+In deze bundel vindt de lezer een veelheid aan meningen, gedachten, indrukken en gevoelens, allemaal gebaseerd op historische feiten, die vaak niet bekend zijn.
 
 Aan dit boek heeft ook Roger van Oordt, oud-directeur van Christenen voor Israël, meegewerkt.
 
@@ -15880,17 +16254,16 @@ Mosab Hassan Yousef &amp; Ron Brackin</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>74.50 EUR</g:price>
-    <g:sale_price>29.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/collier-labradoriet-en-parel</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/14153%20goudkl%20ketting%20labradoriet%20okt%2025-01M86FWKPDYQRQA4SH9R5MS0WF.jpg</g:image_link>
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01M86FWKWSAE6C58W1CCH2M97T</g:item_group_id>
     <g:mpn>14153</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Colliers</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
-    <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
-    <g:custom_number_0>29.50</g:custom_number_0>
+    <g:product_type>Cadeaus &gt; Cadeaus voor haar &gt; Sieraden &amp; Mode &gt; Colliers</g:product_type>
+    <g:custom_label_0>Cadeaus</g:custom_label_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>30 tot 75 euro</g:custom_label_2>
+    <g:custom_number_0>74.50</g:custom_number_0>
   </item>
   <item>
     <g:id>75421</g:id>

@@ -146,7 +146,7 @@ Waarvan verzadigd (gram) 0
 Waarvan onverzadigd (gram) 0
 Cholesterol (mg) 0
 Natrium (mg) 6</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.35 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/jam?sku=67022</g:link>
@@ -224,7 +224,7 @@ Waarvan onverzadigd (gram) 0
 Cholesterol (mg) 0
 Natrium (mg) 1
 Zout 0</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.35 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/jam?sku=67010</g:link>
@@ -1264,7 +1264,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67174</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1313,7 +1313,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67167</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1362,7 +1362,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67176</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1411,7 +1411,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67184</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1460,7 +1460,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67187</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1509,7 +1509,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67175</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1558,7 +1558,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67185</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1592,7 +1592,6 @@ Zoete paprika</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>4.20 EUR</g:price>
-    <g:sale_price>1.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/kruiden?sku=67170</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67170-01KC70TRT1QG3W0KTRQ5CPJ5YT.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67171-01KC70TRQ4YPSDP6W0N4M67AN7.jpg</g:additional_image_link>
@@ -1608,11 +1607,11 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67170</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>1.50</g:custom_number_0>
+    <g:custom_number_0>4.20</g:custom_number_0>
   </item>
   <item>
     <g:id>67156</g:id>
@@ -1657,7 +1656,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67156</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1706,7 +1705,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67186</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1755,7 +1754,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67181</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1804,7 +1803,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67155</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1853,7 +1852,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67172</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1902,7 +1901,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67171</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -1951,7 +1950,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67161</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2000,7 +1999,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67163</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2049,7 +2048,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67182</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2098,7 +2097,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67165</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2147,7 +2146,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67158</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2196,7 +2195,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67157</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2245,7 +2244,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67160</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -2294,7 +2293,7 @@ Zoete paprika</g:description>
     <g:brand>Taam Vareach Ltd</g:brand>
     <g:item_group_id>prod_01K18TP1A6ZSGQGVHN9X67NCE3</g:item_group_id>
     <g:mpn>67188</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen</g:product_type>
+    <g:product_type>Voedsel &amp; Keuken &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
@@ -4165,7 +4164,9 @@ Roestvrij staal</g:description>
     <g:title>Pen van olijfhout</g:title>
     <g:description>Een met de hand gemaakte pen uit Bethlehem van olijfhout met goudkleurige details.
 Wordt geleverd in een bijpassende metalen geschenkdoos.
-Schrijfkleur: blauw</g:description>
+Schrijfkleur: blauw
+
+Voor €2,50 kunt u een nieuwe vulling bestellen. Neem hiervoor contact op via info@israelwinkel.nl of 033-2458814</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>24.95 EUR</g:price>
@@ -4385,29 +4386,6 @@ Verkrijgbaar in 5 verschillende kleuren.
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
     <g:custom_number_0>4.95</g:custom_number_0>
-  </item>
-  <item>
-    <g:id>19066</g:id>
-    <g:title>Goudkleurig herenhorloge</g:title>
-    <g:description>Een prachtig goudkleurig herenhorloge van roestvrij staal.
-Met op de wijzerplaat in goudkleur gegraveerd de Menora-Davidster-Ichtusvis en daarbij een datumnotering.
-Diameter 42mm
-Waterdicht 5ATM
-Wordt geleverd in een geschenkdoos.
-Let op: de horlogeband moet nog op maat gemaakt worden. U kunt hiervoor langs uw juwelier of als u handig bent kunt u dit zelf doen (via internet zijn hiervoor setjes te bestellen voor een zacht prijsje).</g:description>
-    <g:availability>out of stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>169.00 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/goudkleurig-herenhorloge</g:link>
-    <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/4673256774.jpg</g:image_link>
-    <g:brand>Kvutzat Yavne Time</g:brand>
-    <g:item_group_id>prod_01K18TP1A8TWBF18S2B9AEHS9J</g:item_group_id>
-    <g:mpn>19066</g:mpn>
-    <g:product_type>Cadeaus &gt; Cadeaus voor hem &gt; Sieraden &amp; Mode &gt; Horloge</g:product_type>
-    <g:custom_label_0>Cadeaus</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>vanaf 75 euro</g:custom_label_2>
-    <g:custom_number_0>169.00</g:custom_number_0>
   </item>
   <item>
     <g:id>74804</g:id>
@@ -4638,7 +4616,7 @@ Breedte +/- 20,5cm
 U heeft vast wel eens gehoord van het Chanoekafeest. Chanoeka betekent Inwijding. Het feest gaat om een gebeurtenis die heeft plaatsgevonden in de tijd tussen het Oude en het Nieuwe Testament. Tijdens de Joodse opstand onder leiding van de Makkabeeën heroverden de Joden hun geliefde Tempel op de Griekse overheersing. Toen zij daar aan kwamen wilden zij de Tempel natuurlijk in ere herstellen. Volgens de overlevering was er niet genoeg olie voor de menora om te blijven branden, maar er werd een vat met olie gevonden dat precies genoeg bleek. Door een wonder bleef de olie acht dagen branden! Precies genoeg tijd voor de Joden om nieuwe olie te maken voor het branden van de menora.
 Ter ere van deze bijzondere tijd viert men in december het Chanoekafeest. Tijdens dit feest wordt een bijzondere kandelaar aangestoken, namelijk de Chanoekia. Door deze kandelaar wordt het feest ook wel het feest van het Licht genoemd. De Chanoekia heeft negen armen in plaats van zeven. En het bijzondere is de vooruitstekende arm in het midden. Het lichtje op deze arm wordt de dienaar genoemd. Hiermee worden de andere lichtjes aangestoken, op de eerste avond één, en dan elke avond een meer. Totdat er op de laatste avond acht lichtjes branden.
 Chanoeka is het feest dat ook echt naar buiten toe wordt gevierd. Kandelaren worden vaak in het raam geplaatst om zo het licht de wereld in te laten schijnen.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>99.00 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/chanoekia-met-davidster?sku=94409</g:link>
@@ -9913,7 +9891,7 @@ De wortel van de polygonum plant bevat effectieve antivirale en antibacteriële 
 Ingrediënten: Petrolatum, Sage (Salvia Officinalis) &amp; Polygonum Bistorta, Phenoexyethanol, Glyceryl Caprylae, Anisic Acid.</g:description>
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
-    <g:price>6.50 EUR</g:price>
+    <g:price>6.95 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/moraz-lippenbalsem</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/2893539865.jpg</g:image_link>
     <g:brand>Moraz medical herbs ltd</g:brand>
@@ -9923,7 +9901,7 @@ Ingrediënten: Petrolatum, Sage (Salvia Officinalis) &amp; Polygonum Bistorta, P
     <g:custom_label_0>Mooi &amp; Gezond</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>6.50</g:custom_number_0>
+    <g:custom_number_0>6.95</g:custom_number_0>
   </item>
   <item>
     <g:id>19061</g:id>
@@ -12338,7 +12316,7 @@ Al een decennium verwelkomt ze mensen van over de hele wereld in haar kookstudio
 Hardcover
 287 pagina's
 Esther Erwteman</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>34.50 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/vegatov</g:link>
@@ -13413,27 +13391,6 @@ Optimale pasvorm, verdikt hiel- en teenstuk voor het opvangen van schokken. Ook 
     <g:custom_number_0>14.95</g:custom_number_0>
   </item>
   <item>
-    <g:id>33031</g:id>
-    <g:title>Slijtvaste sokken - Sokken 39-42 lichtgrijs</g:title>
-    <g:description>Slijtvaste sok voor dagelijks gebruik, gemaakt van functionele garens die vocht en warmte goed reguleren.
-Optimale pasvorm, verdikt hiel- en teenstuk voor het opvangen van schokken. Ook geschikt als wandelsok.
-53% wol, 36% polycon, 7% polyamide, 4% spandex.</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>14.95 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/slijtvaste-sokken?sku=33031</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/33030-01KKKPQB6CGNT3VFYXKKZKTZMA.png</g:image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/33032%20slijtvast-01M1E85EQF3SCFW9NNJYQ6KC89.png</g:additional_image_link>
-    <g:brand>Israël Producten Centrum</g:brand>
-    <g:item_group_id>prod_01KKKPQB98N0NPCZ366PNXE5FX</g:item_group_id>
-    <g:mpn>33031</g:mpn>
-    <g:product_type>Sieraden &amp; Mode &gt; Sokken &gt; Mooi &amp; Gezond &gt; Sportief &gt; Lichaamsverzorging &gt; Voetproducten</g:product_type>
-    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>14.95</g:custom_number_0>
-  </item>
-  <item>
     <g:id>33032</g:id>
     <g:title>Slijtvaste sokken - Sokken 39-42 donkergrijs</g:title>
     <g:description>Slijtvaste sok voor dagelijks gebruik, gemaakt van functionele garens die vocht en warmte goed reguleren.
@@ -13469,6 +13426,27 @@ Optimale pasvorm, verdikt hiel- en teenstuk voor het opvangen van schokken. Ook 
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01KKKPQB98N0NPCZ366PNXE5FX</g:item_group_id>
     <g:mpn>33033</g:mpn>
+    <g:product_type>Sieraden &amp; Mode &gt; Sokken &gt; Mooi &amp; Gezond &gt; Sportief &gt; Lichaamsverzorging &gt; Voetproducten</g:product_type>
+    <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>tot 15 euro</g:custom_label_2>
+    <g:custom_number_0>14.95</g:custom_number_0>
+  </item>
+  <item>
+    <g:id>33031</g:id>
+    <g:title>Slijtvaste sokken - Sokken 39-42 lichtgrijs</g:title>
+    <g:description>Slijtvaste sok voor dagelijks gebruik, gemaakt van functionele garens die vocht en warmte goed reguleren.
+Optimale pasvorm, verdikt hiel- en teenstuk voor het opvangen van schokken. Ook geschikt als wandelsok.
+53% wol, 36% polycon, 7% polyamide, 4% spandex.</g:description>
+    <g:availability>out of stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>14.95 EUR</g:price>
+    <g:link>https://www.israelwinkel.nl/producten/slijtvaste-sokken?sku=33031</g:link>
+    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/33030-01KKKPQB6CGNT3VFYXKKZKTZMA.png</g:image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/33032%20slijtvast-01M1E85EQF3SCFW9NNJYQ6KC89.png</g:additional_image_link>
+    <g:brand>Israël Producten Centrum</g:brand>
+    <g:item_group_id>prod_01KKKPQB98N0NPCZ366PNXE5FX</g:item_group_id>
+    <g:mpn>33031</g:mpn>
     <g:product_type>Sieraden &amp; Mode &gt; Sokken &gt; Mooi &amp; Gezond &gt; Sportief &gt; Lichaamsverzorging &gt; Voetproducten</g:product_type>
     <g:custom_label_0>Sieraden &amp; Mode</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
@@ -14084,49 +14062,6 @@ Ook verkrijgbaar in een set voor de normaal/vette huid.</g:description>
     <g:custom_number_0>39.50</g:custom_number_0>
   </item>
   <item>
-    <g:id>67332</g:id>
-    <g:title>Set BBQsaus en shish kebab kruiden</g:title>
-    <g:description>Breng extra smaak aan tafel met onze rijke BBQ-saus en geurige shish kebab kruidenmix!
-Heerlijk bij gegrild vlees, kip of spareribs, maar ook verrassend lekker over gebakken aardappeltjes, gehaktballetjes of gegrilde groenten.
-
-De kruidenmix geeft een warme, kruidige smaak aan marinades, ovenschotels en wraps, terwijl de BBQ-saus zorgt voor een volle, lichtzoete finishing touch.
-Perfect voor een gezellige barbecue of gewoon een smakelijke zomerse maaltijd in eigen tuin!</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>11.35 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/set-bbqsaus-en-shish-kebab-kruiden</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67332%20set%20saus-01KSQ5WF3Q92ME1EW9S3RC9JQE.png</g:image_link>
-    <g:brand>Israël Producten Centrum</g:brand>
-    <g:item_group_id>prod_01KSQ5WF7BTQT3Y9JNVT0Q3QN9</g:item_group_id>
-    <g:mpn>67332</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Saus &gt; Ingredienten</g:product_type>
-    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>11.35</g:custom_number_0>
-  </item>
-  <item>
-    <g:id>67333</g:id>
-    <g:title>Set pruimensaus en BBQ-kip kruiden</g:title>
-    <g:description>Geef de gerechten een smaakvolle upgrade met deze heerlijke combinatie van pruimensaus en BBQ-kip kruiden.
-De zoete, fruitige tonen van de pruimensaus en de kruidige BBQ-smaken zorgen samen voor een verrassend veelzijdige smaakbeleving. Heerlijk bij kip van de barbecue, uit de oven of uit de pan, maar ook perfect voor oosterse rijstgerechten, wokschotels en andere Aziatisch geïnspireerde maaltijden.
-
-Een smaakvol duo dat in geen keuken mag ontbreken!</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>11.35 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/set-pruimensaus-en-bbq-kip-kruiden</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67333%20set%20saus-01KT8XJA5JP2P9510KMBWHYKRF.png</g:image_link>
-    <g:brand>Israël Producten Centrum</g:brand>
-    <g:item_group_id>prod_01KT8XJA9ZXQ38ZFE84YAYJ7MJ</g:item_group_id>
-    <g:mpn>67333</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Saus &gt; Kruidenmixen &gt; Ingredienten</g:product_type>
-    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>11.35</g:custom_number_0>
-  </item>
-  <item>
     <g:id>67215</g:id>
     <g:title>Elite Turkse koffie met cardamom</g:title>
     <g:description>Bent u gepassioneerd over Israël en over koffie? Dan is dit de perfecte combinatie!
@@ -14287,26 +14222,6 @@ Jonathan Mor i.s.m. Silvan Schoonhoven</g:description>
     <g:custom_label_1>regulier</g:custom_label_1>
     <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
     <g:custom_number_0>23.99</g:custom_number_0>
-  </item>
-  <item>
-    <g:id>67334</g:id>
-    <g:title>Set chili-garlic saus en Oosterse komijn kruidenmix</g:title>
-    <g:description>Geef je zomerse gerechten extra karakter met deze smaakvolle duo-set van chili-garlic saus en oriental cumin kruidenmix. De pittige, lichtzoete chilisaus met knoflook is perfect als dip, marinade of glaze voor gegrild vlees, vis en groenten van de BBQ. De aromatische komijnmix voegt een warme, oosterse diepte toe aan wokgerechten, couscous, salades en stoofschotels.
-
-Samen brengen ze een krachtige balans van hitte en kruidigheid die ideaal is voor lichte, zomerse maaltijden met een Aziatische twist of een verrassende BBQ-variant.</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>10.15 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/set-chili-garlic-saus-en-oosterse-komijn-kruidenmix</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67334-01KVSTJESKR3XTM4GQFFK0NYH3.png</g:image_link>
-    <g:brand>Israël Producten Centrum</g:brand>
-    <g:item_group_id>prod_01KVSTJEXA45ABAQVQCXDBSDAV</g:item_group_id>
-    <g:mpn>67334</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Saus &gt; Ingredienten</g:product_type>
-    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>10.15</g:custom_number_0>
   </item>
   <item>
     <g:id>29796</g:id>
@@ -15289,40 +15204,6 @@ Verkrijgbaar in de maten S t/m XXL.</g:description>
     <g:custom_number_0>26.50</g:custom_number_0>
   </item>
   <item>
-    <g:id>67723</g:id>
-    <g:title>Granola reep - Noten-cranberry</g:title>
-    <g:description>Heerlijke granola repen! Verkrijgbaar in 4 verschillende smaken:
-Tahini-amandel
-Noten-cranberry
-Cashewnoot-kokos
-Pecan- &amp; hazelnoot
-
-Er zitten 5 repen in een doosje.</g:description>
-    <g:availability>in stock</g:availability>
-    <g:condition>new</g:condition>
-    <g:price>6.50 EUR</g:price>
-    <g:link>https://www.israelwinkel.nl/producten/granola-reep?sku=67723</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20doosje%20klein%20formaat-01M34HAVDP8VN1S2TXFEDT1VFJ.png</g:image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20reep%20klein%20formaat-01M34HAVDRDN13WE8NN5BK6KWE.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20reep%20cranberry%20klein%20formaat-01M34HAVDSDQDBHPPPECWCZA2Y.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20doosje%20klein%20formaat-01M34H6FMG1G7XQXA5EYSE0Q4Y.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20reep%20klein%20formaat-01M34H6FMPSCM99TQB6SNWBJ3Z.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20reep%20pecan%20klein%20formaat-01M34H6FMQA0P3PTQBTGSPWVRF.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20doosje%20klein%20formaat-01M34H7R1RDXJBW2RSWQ42AJCD.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20reep%20klein%20formaat-01M34H7R1TCGR64ZQP84NK6RMM.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20reep%20cashew%20klein%20formaat-01M34H7R1X1X8YCPSJBMA2X5K4.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67724%20doosje%20klein%20formaat-01M34HCKS900JVB9GMM5F91VC5.png</g:additional_image_link>
-    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67724%20reep%20klein%20formaat-01M34HCKSBTXTX5RRW4RWRC7W5.png</g:additional_image_link>
-    <g:brand>Israël Producten Centrum</g:brand>
-    <g:item_group_id>prod_01M34F0ADJ5WRW2QPW65R1C1GK</g:item_group_id>
-    <g:mpn>67723</g:mpn>
-    <g:product_type>Voedsel &amp; Keuken &gt; Tussendoor</g:product_type>
-    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>tot 15 euro</g:custom_label_2>
-    <g:custom_number_0>6.50</g:custom_number_0>
-  </item>
-  <item>
     <g:id>67724</g:id>
     <g:title>Granola reep - Tahini-amandel</g:title>
     <g:description>Heerlijke granola repen! Verkrijgbaar in 4 verschillende smaken:
@@ -15350,6 +15231,40 @@ Er zitten 5 repen in een doosje.</g:description>
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01M34F0ADJ5WRW2QPW65R1C1GK</g:item_group_id>
     <g:mpn>67724</g:mpn>
+    <g:product_type>Voedsel &amp; Keuken &gt; Tussendoor</g:product_type>
+    <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
+    <g:custom_label_1>regulier</g:custom_label_1>
+    <g:custom_label_2>tot 15 euro</g:custom_label_2>
+    <g:custom_number_0>6.50</g:custom_number_0>
+  </item>
+  <item>
+    <g:id>67723</g:id>
+    <g:title>Granola reep - Noten-cranberry</g:title>
+    <g:description>Heerlijke granola repen! Verkrijgbaar in 4 verschillende smaken:
+Tahini-amandel
+Noten-cranberry
+Cashewnoot-kokos
+Pecan- &amp; hazelnoot
+
+Er zitten 5 repen in een doosje.</g:description>
+    <g:availability>in stock</g:availability>
+    <g:condition>new</g:condition>
+    <g:price>6.50 EUR</g:price>
+    <g:link>https://www.israelwinkel.nl/producten/granola-reep?sku=67723</g:link>
+    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20doosje%20klein%20formaat-01M34HAVDP8VN1S2TXFEDT1VFJ.png</g:image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20reep%20klein%20formaat-01M34HAVDRDN13WE8NN5BK6KWE.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67723%20reep%20cranberry%20klein%20formaat-01M34HAVDSDQDBHPPPECWCZA2Y.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20doosje%20klein%20formaat-01M34H6FMG1G7XQXA5EYSE0Q4Y.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20reep%20klein%20formaat-01M34H6FMPSCM99TQB6SNWBJ3Z.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67721%20reep%20pecan%20klein%20formaat-01M34H6FMQA0P3PTQBTGSPWVRF.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20doosje%20klein%20formaat-01M34H7R1RDXJBW2RSWQ42AJCD.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20reep%20klein%20formaat-01M34H7R1TCGR64ZQP84NK6RMM.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67722%20reep%20cashew%20klein%20formaat-01M34H7R1X1X8YCPSJBMA2X5K4.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67724%20doosje%20klein%20formaat-01M34HCKS900JVB9GMM5F91VC5.png</g:additional_image_link>
+    <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/67724%20reep%20klein%20formaat-01M34HCKSBTXTX5RRW4RWRC7W5.png</g:additional_image_link>
+    <g:brand>Israël Producten Centrum</g:brand>
+    <g:item_group_id>prod_01M34F0ADJ5WRW2QPW65R1C1GK</g:item_group_id>
+    <g:mpn>67723</g:mpn>
     <g:product_type>Voedsel &amp; Keuken &gt; Tussendoor</g:product_type>
     <g:custom_label_0>Voedsel &amp; Keuken</g:custom_label_0>
     <g:custom_label_1>regulier</g:custom_label_1>
@@ -15748,7 +15663,7 @@ De inhoud van het pakket kan afwijken als een wijn (tijdelijk) is uitverkocht.</
     <g:price>74.95 EUR</g:price>
     <g:sale_price>65.00 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/proefpakket-wijn-najaar-2026</g:link>
-    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/09567%20pakket%20wijnen%20najaar%202026%20met%20gewurztraminer-01M709QACRDZ6XXB5P0S5R2MBR.png</g:image_link>
+    <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/09567%20pakket%20wijnen%20najaar%202026%20met%20%252B%20cab%20sauv%20%252B%20pinot-01M98AJA0HYNCRNP25V0RDH64G.png</g:image_link>
     <g:brand>Israël Producten Centrum</g:brand>
     <g:item_group_id>prod_01M4DM4W8B8THH8MMXFP12GPGS</g:item_group_id>
     <g:mpn>09567</g:mpn>
@@ -16046,7 +15961,7 @@ Afdronk: Redelijk lang.
 Wijn/spijs: Belegen harde kazen, noten, appeltaart met kaneel, stokbrood met tomatenspread, haché, rode kool met draadjesvlees, chorizo of salami.
 Opmerking: Voor deze wijn werd jonge aanplant Cabernet Sauvignon gebruikt. De wijnmaker kan met de moderne vinificatie (gisting) technieken de natuurlijke zoetheid uit de druif bewaren.
 In verband met het risico op breuk bij verzending is de minimum bestelhoeveelheid voor wijnen: 6 flessen (assorti) of een veelvoud hiervan.</g:description>
-    <g:availability>in stock</g:availability>
+    <g:availability>out of stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>10.50 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/zmora?sku=09206</g:link>

@@ -1,10 +1,10 @@
 {
-  "generated_utc": "2026-12-09T17:49:28+00:00",
-  "source_items": 611,
-  "feed_items": 611,
+  "generated_utc": "2026-12-10T19:30:01+00:00",
+  "source_items": 610,
+  "feed_items": 610,
   "skipped": 0,
   "in_stock": 538,
-  "out_of_stock": 73,
+  "out_of_stock": 72,
   "on_sale": 37,
   "duplicate_ids": [
     "75226",
@@ -16,13 +16,13 @@
     "75227 -> 75227..",
     "75228 -> 75228.."
   ],
-  "brand_fallback": 226,
+  "brand_fallback": 225,
   "titles_cleaned": 390,
   "description_fallback": 1,
   "coverage": {
-    "sitemap_product_pages": 432,
-    "feed_product_pages": 421,
-    "covered": 421,
+    "sitemap_product_pages": 431,
+    "feed_product_pages": 420,
+    "covered": 420,
     "coverage": 0.9745,
     "in_sitemap_not_in_feed": [
       "/producten/ik-wil-mijn-product-laten-inpakken",

@@ -6961,6 +6961,7 @@ Esther Erwteman is geboren en getogen in Amsterdam en bovendien Joods. Ze woont 
     <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>33.99 EUR</g:price>
+    <g:sale_price>22.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/kookboek-tahin</g:link>
     <g:image_link>https://d2j6dbq0eux0bg.cloudfront.net/images/33520419/3250825820.jpg</g:image_link>
     <g:brand>Israël Producten Centrum</g:brand>
@@ -6968,9 +6969,9 @@ Esther Erwteman is geboren en getogen in Amsterdam en bovendien Joods. Ze woont 
     <g:mpn>29654</g:mpn>
     <g:product_type>Keuken &gt; Kookboeken</g:product_type>
     <g:custom_label_0>Keuken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>30 tot 75 euro</g:custom_label_2>
-    <g:custom_number_0>33.99</g:custom_number_0>
+    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
+    <g:custom_number_0>22.50</g:custom_number_0>
   </item>
   <item>
     <g:id>29656</g:id>
@@ -10448,7 +10449,7 @@ De tekst is kort gehouden, maar de vele Bijbelverwijzingen zorgen voor het nodig
 
 Paperback
 De Vreugd</g:description>
-    <g:availability>out of stock</g:availability>
+    <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>7.00 EUR</g:price>
     <g:link>https://www.israelwinkel.nl/producten/het-geheim-van-israel</g:link>
@@ -12184,9 +12185,10 @@ Al een decennium verwelkomt ze mensen van over de hele wereld in haar kookstudio
 Hardcover
 287 pagina's
 Esther Erwteman</g:description>
-    <g:availability>out of stock</g:availability>
+    <g:availability>in stock</g:availability>
     <g:condition>new</g:condition>
     <g:price>34.50 EUR</g:price>
+    <g:sale_price>22.50 EUR</g:sale_price>
     <g:link>https://www.israelwinkel.nl/producten/vegatov</g:link>
     <g:image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/29779%20Vegatov%20voorkant-01KFBAAJ219S1K2MRG9FTKM4RF.jpg</g:image_link>
     <g:additional_image_link>https://isreal-winkel.ams3.digitaloceanspaces.com/29779%20Vegatov%20achterkant-01KFBAAJ22FJJGE005E7R57VHD.jpg</g:additional_image_link>
@@ -12195,9 +12197,9 @@ Esther Erwteman</g:description>
     <g:mpn>29779</g:mpn>
     <g:product_type>Boeken &gt; Voedsel &amp; Keuken &gt; Keuken &gt; Kookboeken</g:product_type>
     <g:custom_label_0>Boeken</g:custom_label_0>
-    <g:custom_label_1>regulier</g:custom_label_1>
-    <g:custom_label_2>30 tot 75 euro</g:custom_label_2>
-    <g:custom_number_0>34.50</g:custom_number_0>
+    <g:custom_label_1>aanbieding</g:custom_label_1>
+    <g:custom_label_2>15 tot 30 euro</g:custom_label_2>
+    <g:custom_number_0>22.50</g:custom_number_0>
   </item>
   <item>
     <g:id>68035</g:id>
